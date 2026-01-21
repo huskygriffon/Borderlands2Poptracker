@@ -1,9 +1,3 @@
-# Template Pack for PopTracker
-
-This a template tracker package for PopTracker.
-
-Includes examples for AP and SNES memory autotracking and beginner-friendly explanations in the pack.
-
 ## Installation
 
 Just download the latest build or source and put in your packs folder (unpacked).
