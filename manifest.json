@@ -1,17 +1,12 @@
 {
-  // this the manifest for you pack
-  // it contains basic information about your pack
-  // for more info on the manifest check: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#manifest
-  "name": "Template Pack for PopTracker",
-  "game_name": "<put your game title here>",
+  "name": "Borderlands 2 AP Tracker",
+  "game_name": "Borderlands 2",
   "package_version": "1.0.0.0",
-  "package_uid": "template_pack",
-  // enables SNES memory autotracking interface - remove/change if not needed
-  "platform": "snes",
-  "author": "Cyb3R",
-  "min_poptracker_version": "0.25.9",
-  // put the version you tested against here!
-  "target_poptracker_version": "0.32.0",
+  "package_uid": "Borderlands 2",
+  "platform": "PC",
+  "author": "Husky ",
+  "min_poptracker_version": "0.33.0",
+  "target_poptracker_version": "0.33.0",
   "variants": {
     "standard": {
       "display_name": "Map Tracker",
