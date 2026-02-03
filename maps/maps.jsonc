@@ -1,13 +1,241 @@
 [
   //more info: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#maps
   {
-    "name": "map1",
+    "name": "world",
     "location_size": 48,
     "location_border_thickness": 4,
     "img": "images/maps/map.png"
   },
   {
-    "name": "map2",
+    "name": "windshearwaste",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "southernshelf",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "southernshelfbay",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "frostburncanyon",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "threehornsdivide",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "tundraexpress",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "endoftheline",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "sanctuary",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "sanctuary2",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "sanctuaryhole",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "causticcaverns",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "aridnexusbadlands",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "aridnexusboneyard",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "sawtoothcauldron",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "eridiumblight",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "vaultofthewarrior",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "orechasm",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "herospass",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "bloodshotramparts",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "bloodshotstronghold",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "threehornsvalley",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "southpawsteampower",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "naturalselectionannex",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "fridge",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "finksslaughterhouse",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "wildlifeexploitationpreserve",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "opportunity",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "highlands",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "dust",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "holyspirits",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "friendshipgulag",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "lynchwood",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "thousandcuts",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "terramorphouspeak",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "bunker",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "controlcoreangel",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "highlandsoutwash",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map.png"
+  },
+  {
+    "name": "weaponmap",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/map_2.png"
+  },
+  {
+    "name": "challengemap",
     "location_size": 48,
     "location_border_thickness": 4,
     "img": "images/maps/map_2.png"
